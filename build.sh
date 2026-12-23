@@ -22,3 +22,7 @@ echo "Build date:"
 date
 
 echo "Build completed successfully"
+
+echo "Version 2.0"
+echo "Automated build triggered by GitHub code change"
+echo "Jenkins Poll SCM test successful"
