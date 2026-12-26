@@ -4,19 +4,19 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building application from GitHub'
+                echo'Building application automatically using Poll SCM'
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Testing application from GitHub'
+                echo 'Testing application automatically using Poll SCM'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deploying application from GitHub'
+                echo 'Deploying application automatically using Poll SCM'
             }
         }
     }
